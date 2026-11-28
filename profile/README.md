@@ -1,4 +1,4 @@
-# exclnt
+# Exclnt
 
 **Build. Learn. Share. Grow.**
 
